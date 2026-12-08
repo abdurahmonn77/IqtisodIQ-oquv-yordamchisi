@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <meta
+      name="description"
+      content="Harbiy Iqtisodiy Xavfsizlik faniga oid o‘quv materiallari asosida savol-javob platformasi."
+    />
+    <title>HIX — O‘quv yordamchisi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Asosiy menyu">
+        <a class="brand" href="#home" aria-label="HIX bosh sahifa">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path
+                d="M20 3.5 34 9v9.7c0 8.5-5.8 14.5-14 17.8C11.8 33.2 6 27.2 6 18.7V9l14-5.5Z"
+                fill="currentColor"
+              />
+              <path
+                d="M13 20.2h14M20 13.2v14"
+                stroke="#fff"
+                stroke-width="2.3"
+                stroke-linecap="round"
+              />
+              <circle
+                cx="20"
+                cy="20"
+                r="10.8"
+                stroke="#fff"
+                stroke-opacity=".75"
+                stroke-width="1.3"
+              />
+            </svg>
+          </span>
+          <span class="brand-copy"
+            ><strong>HIX</strong><small>O‘QUV YORDAMCHISI</small></span
+          >
+        </a>
+
+        <div class="course-card">
+          <span class="course-icon" aria-hidden="true">◈</span>
+          <div>
+            <small>FAN</small><strong>Harbiy iqtisodiy<br />xavfsizlik</strong>
+          </div>
+          <span class="course-chevron" aria-hidden="true">⌄</span>
+        </div>
+
+        <p class="nav-label">ISH MAYDONI</p>
+        <nav class="main-nav">
+          <button class="nav-item active" data-view="chat" type="button">
+            <span class="nav-icon">▤</span><span>Savol-javob</span>
+          </button>
+          <button class="nav-item" data-view="materials" type="button">
+            <span class="nav-icon">▧</span><span>O‘quv materiallari</span
+            ><span class="nav-count" id="nav-count">0</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+        <div class="source-heading">
+          <p class="nav-label">MATERIAL MANBALARI</p>
+          <button
+            class="icon-button tiny"
+            id="sidebar-add"
+            type="button"
+            title="Material qo‘shish"
+            aria-label="Material qo‘shish"
+          >
+            +
+          </button>
+        </div>
+        <div class="source-list" id="sidebar-sources">
+          <div class="empty-sources">Hozircha material yo‘q</div>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="privacy-note">
+            <span class="privacy-icon">⌑</span>
+            <p>
+              <strong>Asl fayl qurilmada qoladi</strong><br />AI ga faqat mos
+              parchalar yuboriladi.
+            </p>
+          </div>
+          <div class="profile">
+            <div class="avatar">S</div>
+            <div class="profile-copy">
+              <strong>Talaba</strong><small>JXU</small>
+            </div>
+            <button
+              class="icon-button"
+              type="button"
+              aria-label="Profil sozlamalari"
+            >
+              ···
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-area" id="home">
+        <header class="topbar">
+          <div class="breadcrumbs">
+            <span>Fanlar</span><span class="crumb-separator">/</span
+            ><strong>Harbiy iqtisodiy xavfsizlik</strong>
+          </div>
+          <div class="top-actions">
+            <span class="mode-pill" id="ai-mode-pill"
+              ><span class="status-dot" id="ai-status-dot"></span
+              ><span id="ai-mode-label">AI server tekshirilmoqda</span></span
+            ><button class="help-button" id="how-it-works" type="button">
+              <span>ⓘ</span> Qanday ishlaydi?
+            </button>
+          </div>
+        </header>
+
+        <section class="view chat-view" id="chat-view">
+          <div class="chat-scroll" id="chat-scroll">
+            <div class="welcome" id="welcome">
+              <div class="welcome-mark"><span>H</span><i></i></div>
+              <div class="eyebrow">
+                <span class="eyebrow-line"></span> SIZNING FAN BO‘YICHA
+                YORDAMCHINGIZ
+              </div>
+              <h1>
+                Bilimingizga tayanch<br />bo‘ladigan <span>yordamchi.</span>
+              </h1>
+              <p class="welcome-copy">
+                Harbiy iqtisodiy xavfsizlik bo‘yicha savol bering. AI faqat
+                yuklangan materialdagi topilgan parchalarni xulosa qiladi va asl
+                manbani ham ko‘rsatadi. Dalil bo‘lmasa, javob bermaydi.
+              </p>
+
+              <div class="grounding-card">
+                <div class="grounding-icon">✓</div>
+                <div>
+                  <strong>Taxmin yo‘q. Manba bor.</strong>
+                  <p>
+                    AI xulosasi tagida o‘zgartirilmagan matn, fayl nomi va
+                    sahifa/satr ko‘rsatiladi.
+                  </p>
+                </div>
+                <span class="grounding-spark">✳</span>
+              </div>
+
+              <div class="getting-started" id="getting-started">
+                <div class="step-number">01</div>
+                <div class="step-copy">
+                  <strong>O‘quv materialini qo‘shing</strong
+                  ><span>TXT, Markdown yoki matnli PDF faylini yuklang.</span>
+                </div>
+                <button
+                  class="primary-button"
+                  id="welcome-upload"
+                  type="button"
+                >
+                  <span>＋</span> Material yuklash
+                </button>
+              </div>
+              <p class="demo-disclaimer">
+                Hozircha sizning o‘quv materiallaringiz yuklanmagan. Material
+                qo‘shilmaguncha javob berilmaydi.
+              </p>
+            </div>
+            <div
+              class="conversation"
+              id="conversation"
+              aria-live="polite"
+            ></div>
+          </div>
+
+          <div class="composer-wrap">
+            <div class="composer" id="composer">
+              <textarea
+                id="question-input"
+                rows="1"
+                placeholder="Savolingizni yozing..."
+                aria-label="Savolingizni yozing"
+                disabled
+              ></textarea>
+              <div class="composer-footer">
+                <div class="composer-hint">
+                  <span class="lock-icon">⌑</span
+                  ><span id="composer-hint"
+                    >Avval o‘quv materiallarini yuklang</span
+                  >
+                </div>
+                <button
+                  id="send-question"
+                  class="send-button"
+                  type="button"
+                  disabled
+                  aria-label="Savolni yuborish"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M12 19V5m-6 6 6-6 6 6"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <p class="disclaimer">
+              AI xulosasi faqat mos topilgan parchalarni ishlatadi. Savol va shu
+              parchalar OpenAI API ga yuboriladi; asl fayllar yuborilmaydi.
+              Rasmiy qarorlar uchun manbani tekshiring.
+            </p>
+          </div>
+        </section>
+
+        <section class="view materials-view hidden" id="materials-view">
+          <div class="materials-header">
+            <div>
+              <div class="eyebrow">
+                <span class="eyebrow-line"></span> BILIMLAR MANBAI
+              </div>
+              <h1>O‘quv <span>materiallari</span></h1>
+              <p>
+                Yuklangan matnli manbalar savollarga javob topishda ishlatiladi.
+              </p>
+            </div>
+            <button class="primary-button" id="materials-upload" type="button">
+              <span>＋</span> Material yuklash
+            </button>
+          </div>
+          <div class="materials-notice">
+            <span>ⓘ</span>
+            <p>
+              <strong>Javoblar shu yerdagi manbalar bilan cheklanadi.</strong>
+              TXT, Markdown va matnli PDF qo‘llab-quvvatlanadi. Skanerlangan PDF
+              (rasm) uchun OCR yo‘q. Ajratilgan matn qurilmada saqlanadi; PDF
+              faylining o‘zi saqlanmaydi. AI xulosasi yoqilganida savol va faqat
+              tanlangan matn parchalar OpenAI API ga yuboriladi.
+            </p>
+          </div>
+          <div class="materials-stats">
+            <div>
+              <small>JAMI MANBALAR</small
+              ><strong id="materials-total">0</strong>
+            </div>
+            <div>
+              <small>QIDIRUV USULI</small><strong>AI + manba parchalar</strong>
+            </div>
+            <div>
+              <small>AI XULOSASI</small
+              ><strong class="disabled-feature" id="ai-feature-status"
+                ><span></span>Server sozlanmoqda</strong
+              >
+            </div>
+          </div>
+          <div class="list-heading">
+            <div>
+              <h2>Yuklangan manbalar</h2>
+              <span id="material-count-label">0 ta material</span>
+            </div>
+            <button
+              class="text-button"
+              id="clear-materials"
+              type="button"
+              hidden
+            >
+              Barchasini o‘chirish
+            </button>
+          </div>
+          <div class="materials-list" id="materials-list"></div>
+          <div class="empty-materials" id="empty-materials">
+            <div class="empty-icon">▧</div>
+            <h3>Hali material qo‘shilmagan</h3>
+            <p>
+              Fan bo‘yicha konspekt yoki dars materialini yuklang.<br />Platforma
+              javob topa olmasa, taxmin qilmaydi.
+            </p>
+            <button class="secondary-button" id="empty-upload" type="button">
+              Birinchi materialni yuklash <span>→</span>
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <input
+      id="file-input"
+      type="file"
+      accept=".txt,.md,.pdf,text/plain,text/markdown,application/pdf"
+      multiple
+      hidden
+    />
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <dialog class="info-dialog" id="info-dialog">
+      <button class="dialog-close" id="dialog-close" aria-label="Yopish">
+        ×
+      </button>
+      <div class="dialog-icon">✳</div>
+      <div class="eyebrow">ISH TAMOYILI</div>
+      <h2>Manba topilmasa,<br /><span>javob ham bo‘lmaydi.</span></h2>
+      <p>
+        Platforma TXT, Markdown yoki matnli PDF ichidan mos parchalarni topadi.
+        AI yoqilganida savol va faqat tanlangan parchalar OpenAI API ga
+        yuborilib xulosa qilinadi; asl fayllar yuborilmaydi. O‘zgartirilmagan
+        parchalar xulosa ostida manbasi bilan ko‘rsatiladi. Dalil yetarli
+        bo‘lmasa, AI javob bermaydi. Skanerlangan PDF uchun OCR yo‘q.
+      </p>
+      <div class="dialog-rule">
+        <span>01</span>
+        <div>
+          <strong>Manbalar</strong
+          ><small>Asl fayl va ajratilgan matn qurilmada qoladi.</small>
+        </div>
+      </div>
+      <div class="dialog-rule">
+        <span>02</span>
+        <div>
+          <strong>AI uchun yuboriladigan ma’lumot</strong
+          ><small
+            >Savol va faqat mos deb topilgan parchalar OpenAI API ga boradi;
+            to‘liq fayl emas.</small
+          >
+        </div>
+      </div>
+      <div class="dialog-rule">
+        <span>03</span>
+        <div>
+          <strong>Manbani tekshiring</strong
+          ><small
+            >Ko‘rsatilgan parchani asl dars materialidan solishtirib
+            oling.</small
+          >
+        </div>
+      </div>
+      <button
+        class="primary-button dialog-action"
+        id="dialog-done"
+        type="button"
+      >
+        Tushunarli
+      </button>
+    </dialog>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="app.js"></script>
+  </body>
+</html>
