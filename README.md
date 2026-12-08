@@ -37,3 +37,4 @@ Matnli PDFlar 15 MB, 500 sahifa va ajratilgan 500 000 belgi bilan cheklangan. PD
 ## Keyingi bosqich
 
 Universitet miqyosida ishlatish uchun login, ruxsatlar, rate limit, xavfsiz hujjat bazasi, semantik qidiruv, audit va administrator boshqaruvi kerak. Ushbu MVP hozircha bitta lokal brauzer va bitta lokal server uchun.
+-
